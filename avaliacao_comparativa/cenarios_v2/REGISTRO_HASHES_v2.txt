@@ -1,0 +1,33 @@
+Registro de hashes — cenários sistemáticos v2
+Registrado em (UTC): 2026-11-24T20:42:34Z, antes do primeiro sorteio.
+Testes: 8 passed in 0.79s
+
+## Protocolo, código e testes
+7b0bccf91826389a833339bdb03d967bd0abbc557f998884fef85f9dc6b12b9d  PROTOCOLO_cenarios_sistematicos_v2.md
+d6af308c04efcf4cc9c782a6e5d2968442453d9351500ff558afd414dad19cad  cenarios_v2.py
+14e40b08263f375227b1e5b1438bd0dd49623d302e59187f1b0300b4bda24a78  test_cenarios_v2.py
+
+## Entradas (cópias só leitura das saídas congeladas)
+47e721b341ab4999a6c058332d5f2244a33b5bdc967872cc8641fe169eda1df5  work/ext_espacial_setores_v1_1/results/sector_ranking_dev.csv
+8f66d7f907a8f7fd08e73a9de15c904b46ab4e5cfd5e034ebd582554972e0886  work/ext_espacial_setores_v1_1/results/buffer_decisions_dev.csv
+072268664ee3c72f458ebe3786a970cff08ea0babf388e5606b6d52d9263c889  work/ext_espacial_buffer_v1/results/buffer_results_dev.csv
+4ef60de6de63168d15b580463ef2b07e0069b04e679c1ff2195caa44d816eb1e  outputs/campo_urbe01/processamento_cego_v1/ranking_base_original.csv
+095bf8d290d3419824e9b69a84870d59b4d55d93e9a30d5a033796a4e69b22f8  outputs/campo_rural01/processamento_cego_v1/ranking_base_rural01.csv
+7a61e0b8b28eb11208ab506b01397dc7b7373f219dab5f301543cf4c4daed71e  outputs/campo_mata02_mzg2/ensaio_complementar_v2_249/ranking_BASE.csv
+9fd6508cb886ddb79e150f8f8836eb89de3793e85335d8bf9630d0cbc57a1830  outputs/campo_mata03_km21/ranking_BASE.csv
+
+## Fontes externas
+c64b38374a70d14092a78acaefc0758ba0181be6c15ed81ba2502d413db91f99  IGT4SAR_IPP_EuclideanDistance2.py (dferguso/MapSAR_Ex@5c7af4dd)
+SAREnv namurproject/SAREnv@0f2d344d17c0b9c18cec2176dd9b171beba727d6 (sarenv/utils/lost_person_behavior.py: cccd942c8288fab6485df8354eeb447eac7b53ee782973e039e281cc542bf6a9)
+
+## Resultados (gerados depois do registro acima)
+Executado em (UTC): 2026-11-24T20:45:36Z
+b79bf45b33b74a297080602b8e99b5e8358f183b02d4db521018bcbad664ecec  resultados/sorteios.csv
+7e3610b34aab6a1499c2c16c95064b7e0f0b2572198ed45af938d3a6864aebbc  resultados/resumo_estratos.csv
+755745a1db02a8182dd85809b6c28cfcd8321eabe64482b5efb6ea24b43f007b  resultados/figura_curvas_v2.png
+3f5c14113e8ba89aa438212ded02a4554b1430eff3b2a46a3039be36b8094fe0  figura_v2.py
+776a677a21a505f9cac6ca6a49d60d1d2782c4a2934751a371e47c5eb29c10f5  RESUMO_cenarios_v2.md
+
+## Revisão posterior (sem efeito sobre sorteios ou resultados)
+Em 2026-11-27: RESUMO_cenarios_v2.md teve removida uma frase de referência interna; números inalterados.
+2c15b50830d180fb162c937050a243e6fca6a1e1d1cd17340c2eba7bed333463  RESUMO_cenarios_v2.md (revisado)

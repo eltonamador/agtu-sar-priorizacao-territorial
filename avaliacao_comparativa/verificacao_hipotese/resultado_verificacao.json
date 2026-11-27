@@ -1,0 +1,52 @@
+{
+ "dominios": 94,
+ "estados": {
+  "REVISAR": 92,
+  "PRIORIZADO": 2
+ },
+ "criterios": {
+  "C1_GEO02": {
+   "aprovados": 2256,
+   "total": 2256
+  },
+  "C1_GEO03": {
+   "aprovados": 2256,
+   "total": 2256
+  },
+  "C1_GEO05": {
+   "aprovados": 2256,
+   "total": 2256
+  },
+  "C2_escore_final": {
+   "aprovados": 2256,
+   "total": 2256
+  },
+  "C3_posto": {
+   "aprovados": 2256,
+   "total": 2256
+  },
+  "C4_estado_e_codigos": {
+   "aprovados": 94,
+   "total": 94
+  },
+  "C5_estado_com_motivo": {
+   "aprovados": 94,
+   "total": 94
+  },
+  "C6_hash_saidas": {
+   "aprovados": 6,
+   "total": 6
+  }
+ },
+ "falhas": {
+  "C1_GEO02": [],
+  "C1_GEO03": [],
+  "C1_GEO05": [],
+  "C2_escore_final": [],
+  "C3_posto": [],
+  "C4_estado_e_codigos": [],
+  "C5_estado_com_motivo": [],
+  "C6_hash_saidas": []
+ },
+ "resultado": "PASS"
+}
